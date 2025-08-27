@@ -1,0 +1,43 @@
+﻿  CastleHPComponent.cpp
+  EnemyComponent.cpp
+  EnemyHPComponent.cpp
+  TagComponent.cpp
+  Continue.cpp
+  Defeat.cpp
+  Resource.cpp
+  Victory.cpp
+  CastleHPSystem.cpp
+  EnemyHPSystem.cpp
+  InitializeEnemy.cpp
+  ClickComponent.cpp
+  HealthComponent.cpp
+  TowerComponent.cpp
+  ChooseMap.cpp
+  Credit.cpp
+  GamePlay.cpp
+  Help.cpp
+  Lobby.cpp
+  MainMenu.cpp
+  Generating Code...
+  Compiling...
+  Setting.cpp
+  MapLoad.cpp
+  CollisionSystem.cpp
+  InitializeProjectile.cpp
+  PhysicSystem.cpp
+  PathFindingSystem.cpp
+  TextRenderSystem.cpp
+  TowerSystem.cpp
+  World.cpp
+  System.cpp
+  ComponentManager.cpp
+  EntityManager.cpp
+  main.cpp
+  GameState.cpp
+  SpriteRenderSystem.cpp
+  UISpriteComponent.cpp
+  UITextComponent.cpp
+  UISliderSystem.cpp
+  Story.cpp
+  Generating Code...
+  Tower-Defense-HCMUS-K24.vcxproj -> D:\HCMUS\OOP\Project\16-8-2025\bucket\x64\Debug\Tower-Defense-HCMUS-K24.exe

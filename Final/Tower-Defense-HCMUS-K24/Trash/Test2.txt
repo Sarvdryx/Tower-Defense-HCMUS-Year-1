@@ -1,0 +1,815 @@
+GamePlayState
+20
+0 0 0
+2
+HellMap
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+5
+8 10 10 10 1 
+6 2 0
+9 0.378364 1.5
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+1
+0 1 0
+0 1.00005
+0 0.504339
+0
+7
+EntityID: 1025
+TagComponent
+1
+TextComponent
+"20" 70 "assets/Font/Minecraft-Regular.otf" 4294901860 95 20 255 4 0 16777215 17.5 24.5
+-----
+EntityID: 1026
+TagComponent
+1
+TextComponent
+"Difficulty: Hard" 40 "assets/Font/Minecraft-Regular.otf" 4278190180 165 88 255 4 0 16777215 148 16
+-----
+EntityID: 1027
+TagComponent
+1
+TextComponent
+"Wave: 2/5" 40 "assets/Font/Minecraft-Regular.otf" 4294967140 110 130 255 4 0 16777215 94 14
+-----
+EntityID: 1028
+TagComponent
+1
+TextComponent
+"" 50 "assets/Font/Minecraft-Regular.otf" 16711780 250 30 255 2 0 16777215 44.5 19.5
+-----
+EntityID: 1051
+TagComponent
+1
+TextComponent
+"Speed: x1.25" 40 "assets/Font/Minecraft-Regular.otf" 16777060 125 175 255 4 0 16777215 110 16
+-----
+EntityID: 1052
+TagComponent
+1
+TextComponent
+"" 50 "assets/Font/Minecraft-Regular.otf" 4292280575 768 100 255 7 0 16777215 234.5 24.5
+-----
+EntityID: 1053
+TagComponent
+1
+CastleHPComponent
+100 100 1108 39 200 20 16711935 4294967295 2 "HP: 100" 25 4294967295 1108 4 255 2
+-----
+14
+EntityID: 772
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 801
+SoundComponent
+assets/SFX/DestroyTower.mp3
+1
+0
+-----
+EntityID: 823
+SoundComponent
+assets/SFX/DestroyTower.mp3
+1
+0
+-----
+EntityID: 928
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1022
+SpriteComponent
+"assets/HellMap/HellMap.jpg" 0 0 1 1 0 1 1
+MusicComponent
+assets/SFX/Music/Map/HellMap.mp3
+0
+1
+-----
+EntityID: 1023
+SpriteComponent
+"assets/Bg/ShopFrame.png" 1613.5 0 0.5 1.18 0 1 1
+-----
+EntityID: 1024
+TextComponent
+"Heroes Shop" 32 "assets/Font/Minecraft-Regular.otf" 4294967140 1750 120 255 5 1 16777215 100 12.5
+-----
+EntityID: 1029
+SpriteComponent
+"assets/Icon/Coin.png" 0 5 0.28 0.28 0 1 1
+-----
+EntityID: 1054
+SpriteComponent
+"assets/Heroes/cannon_base.png" 801 848 0.8 0.8 0 1 1
+TowerComponent
+2
+0
+801
+848
+0.6
+400
+400
+200
+9
+0
+0.657423
+55
+-1
+-----
+EntityID: 1055
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1056
+SpriteComponent
+"assets/Heroes/archer_base_idle.png" 758 602 3.2 3.2 0 6 0.09
+TowerComponent
+0
+0
+758
+602
+1
+400
+250
+160
+7
+14
+0.273282
+20
+-1
+-----
+EntityID: 1057
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1086
+SpriteComponent
+"assets/Heroes/archer_base_idle.png" 442 634 3.2 3.2 0 6 0.09
+TowerComponent
+0
+0
+442
+634
+1
+400
+250
+160
+7
+14
+0.219406
+20
+-1
+-----
+EntityID: 1087
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+18
+EntityID: 1
+TagComponent
+0
+PositionComponent
+650.939 519.96 0
+VelocityComponent
+-0.633785 -27.4861
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+10 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+1450 3000
+CircleComponent
+650.939 519.96 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 650.939 519.96 -0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 1450 40 5 -30 -50
+-----
+EntityID: 2
+TagComponent
+0
+PositionComponent
+605.398 556.646 0
+VelocityComponent
+27.4971 -0.398226
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+9 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+1850 3000
+CircleComponent
+605.398 556.646 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 605.398 556.646 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 1850 40 5 -30 -50
+-----
+EntityID: 3
+TagComponent
+0
+PositionComponent
+522.61 557.861 0
+VelocityComponent
+27.4971 -0.4016
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+9 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+1350 3000
+CircleComponent
+522.61 557.861 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 522.61 557.861 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 1350 40 5 -30 -50
+-----
+EntityID: 4
+TagComponent
+0
+PositionComponent
+439.411 559.077 0
+VelocityComponent
+27.4971 -0.4018
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+9 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+1600 3000
+CircleComponent
+439.411 559.077 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 439.411 559.077 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 1600 40 5 -30 -50
+-----
+EntityID: 5
+TagComponent
+0
+PositionComponent
+356.905 563.092 0
+VelocityComponent
+27.3341 -3.01052
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+8 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+2100 3000
+CircleComponent
+356.905 563.092 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 356.905 563.092 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 2100 40 5 -30 -50
+-----
+EntityID: 6
+TagComponent
+0
+PositionComponent
+309.694 602.704 0
+VelocityComponent
+0.257707 -27.4988
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+7 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+2350 3000
+CircleComponent
+309.694 602.704 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 309.694 602.704 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 2350 40 5 -30 -50
+-----
+EntityID: 7
+TagComponent
+0
+PositionComponent
+308.744 685.501 0
+VelocityComponent
+0.297253 -27.4971
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+7 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+2100 3000
+CircleComponent
+308.744 685.501 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 308.744 685.501 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 2100 40 5 -30 -50
+-----
+EntityID: 8
+TagComponent
+0
+PositionComponent
+675.146 728.932 0
+VelocityComponent
+-27.4999 0.0804138
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+6 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+1700 3000
+CircleComponent
+675.146 728.932 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 675.146 728.932 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 1700 40 5 -30 -50
+-----
+EntityID: 9
+TagComponent
+0
+PositionComponent
+757.028 728.867 0
+VelocityComponent
+-27.4999 0.0696694
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+6 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+2200 3000
+CircleComponent
+757.028 728.867 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 757.028 728.867 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 2200 40 5 -30 -50
+-----
+EntityID: 10
+TagComponent
+0
+PositionComponent
+839.653 728.616 0
+VelocityComponent
+-27.4999 0.0718771
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+6 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+2600 3000
+CircleComponent
+839.653 728.616 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 839.653 728.616 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 2600 40 5 -30 -50
+-----
+EntityID: 11
+TagComponent
+0
+PositionComponent
+919.43 731.602 0
+VelocityComponent
+-11.2022 -16.9381
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+6 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+919.43 731.602 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 919.43 731.602 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 12
+TagComponent
+0
+PositionComponent
+922.99 813.465 0
+VelocityComponent
+-0.984491 -27.4824
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+5 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+922.99 813.465 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 922.99 813.465 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 13
+TagComponent
+0
+PositionComponent
+925.758 895.995 0
+VelocityComponent
+-0.953401 -27.4835
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+5 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+925.758 895.995 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 925.758 895.995 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 14
+TagComponent
+0
+PositionComponent
+936.725 970.1 0
+VelocityComponent
+-27.4969 -0.40977
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+4 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+936.725 970.1 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 936.725 970.1 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 15
+TagComponent
+0
+PositionComponent
+1019.06 971.36 0
+VelocityComponent
+-27.4968 -0.419765
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+4 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+1019.06 971.36 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 1019.06 971.36 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 16
+TagComponent
+0
+PositionComponent
+1102.47 972.476 0
+VelocityComponent
+-27.4972 -0.394773
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+4 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+1102.47 972.476 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 1102.47 972.476 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 17
+TagComponent
+0
+PositionComponent
+1184.84 973.789 0
+VelocityComponent
+-27.497 -0.408867
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+4 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.8 15 0 7 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+1184.84 973.789 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal2Spritesheet/run.png" 1184.84 973.789 -0.8 0.8 0 6 0.2
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----
+EntityID: 18
+TagComponent
+0
+PositionComponent
+1500 1078.61 0
+VelocityComponent
+0 -26.1414
+PathComponent
+13
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556
+650 480
+1150 480
+1210 380
+3 27.5 0
+EnemyComponent
+0 0 3000 27.5 20 0.2 15 0 6 4294967295 2
+HealthComponent
+3000 3000
+CircleComponent
+1500 1078.61 18 0 0
+SpriteComponent
+"assets/HellMap/HellNormal1Spritesheet/run.png" 1500 1078.61 0.2 0.2 0 19 0.05
+EnemyHPComponent
+3000 3000 40 5 -30 -50
+-----

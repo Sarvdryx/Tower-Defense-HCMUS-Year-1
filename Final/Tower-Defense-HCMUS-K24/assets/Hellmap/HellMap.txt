@@ -1,0 +1,16 @@
+# HellMap waypoint list (x y in pixels)
+# blank/comment lines are ignored
+
+1500 1090
+1500 1085
+1500 1080
+1500 980
+930 970
+920 730
+310 730
+310 570
+385 560
+650 556 
+650 480
+1150 480
+1210 380

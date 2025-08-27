@@ -1,0 +1,635 @@
+GamePlayState
+87
+0 0 1
+1
+FireMap
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+5
+8 10 10 10 1 
+6 3 1.741
+0 0 1.5
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+0
+0 1 0
+0 1.00354
+1 0.118712
+0
+7
+EntityID: 1200
+TagComponent
+1
+TextComponent
+"87" 70 "assets/Font/Minecraft-Regular.otf" 4294901860 95 20 255 4 0 16777215 17.5 24.5
+-----
+EntityID: 1201
+TagComponent
+1
+TextComponent
+"Difficulty: Normal" 40 "assets/Font/Minecraft-Regular.otf" 4294901860 165 88 255 4 0 16777215 166 16
+-----
+EntityID: 1202
+TagComponent
+1
+TextComponent
+"Wave: 3/5" 40 "assets/Font/Minecraft-Regular.otf" 4294967140 110 130 255 4 0 16777215 94 14
+-----
+EntityID: 1203
+TagComponent
+1
+TextComponent
+"+12" 50 "assets/Font/Minecraft-Regular.otf" 16711780 250 30 255 2 0 16777215 44.5 19.5
+-----
+EntityID: 1226
+TagComponent
+1
+TextComponent
+"Speed: x1.0" 40 "assets/Font/Minecraft-Regular.otf" 16777060 125 175 255 4 0 16777215 110 16
+-----
+EntityID: 1227
+TagComponent
+1
+TextComponent
+"" 50 "assets/Font/Minecraft-Regular.otf" 4292280575 768 100 255 7 0 16777215 214.5 24.5
+-----
+EntityID: 1228
+TagComponent
+1
+CastleHPComponent
+100 90 1252 480 180 20 16711935 4294967295 2 "HP: 90" 25 4294967295 1252 445 255 2
+-----
+16
+EntityID: 909
+SoundComponent
+assets/SFX/DestroyTower.mp3
+1
+0
+-----
+EntityID: 940
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1071
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1197
+SpriteComponent
+"assets/FireMap/FireMap.jpg" 0 0 1 1 0 1 1
+MusicComponent
+assets/SFX/Music/Map/FireMap.mp3
+0
+1
+-----
+EntityID: 1198
+SpriteComponent
+"assets/Bg/ShopFrame.png" 1613.5 0 0.5 1.18 0 1 1
+-----
+EntityID: 1199
+TextComponent
+"Heroes Shop" 32 "assets/Font/Minecraft-Regular.otf" 4294967140 1750 120 255 5 1 16777215 100 12.5
+-----
+EntityID: 1204
+SpriteComponent
+"assets/Icon/Coin.png" 0 5 0.28 0.28 0 1 1
+-----
+EntityID: 1229
+SpriteComponent
+"assets/Heroes/mage_up_idle.png" 798 575 2.2 2.2 0 13 0.12
+TowerComponent
+1
+1
+788
+630
+1.3
+420
+420
+220
+9
+0
+0.231686
+70
+-1
+-----
+EntityID: 1230
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1237
+SpriteComponent
+"assets/Heroes/archer_up_idle.png" 590 513 2.2 2.2 0 10 0.09
+TowerComponent
+0
+1
+580
+525
+1.6
+480
+320
+240
+7
+14
+2.88402
+50
+-1
+-----
+EntityID: 1238
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1280
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1312
+SpriteComponent
+"assets/Heroes/archer_base_idle.png" 828 430 3.2 3.2 0 6 0.09
+TowerComponent
+0
+0
+828
+430
+1
+400
+250
+160
+7
+14
+0.961033
+20
+-1
+-----
+EntityID: 1313
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+EntityID: 1357
+SpriteComponent
+"assets/Heroes/archer_up_idle.png" 1005 418 2.2 2.2 0 10 0.09
+TowerComponent
+0
+1
+995
+430
+1.6
+480
+320
+240
+7
+14
+0.526942
+50
+-1
+-----
+EntityID: 1358
+SoundComponent
+assets/SFX/PlaceTower.mp3
+1
+0
+-----
+12
+EntityID: 3
+TagComponent
+0
+PositionComponent
+1257.82 819.426 0
+VelocityComponent
+27.3901 2.45555
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+12 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+810 2400
+CircleComponent
+1257.82 819.426 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 1257.82 819.426 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 810 40 5 -30 -50
+-----
+EntityID: 4
+TagComponent
+0
+PositionComponent
+1177.45 812.85 0
+VelocityComponent
+27.0252 2.72923
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+12 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+490 2400
+CircleComponent
+1177.45 812.85 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 1177.45 812.85 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 490 40 5 -30 -50
+-----
+EntityID: 13
+TagComponent
+0
+PositionComponent
+601.632 259.187 0
+VelocityComponent
+27.4998 0.0918599
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+8 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.5 12 0 1 4294967295 1
+HealthComponent
+350 2400
+CircleComponent
+601.632 259.187 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal2Spritesheet/run.png" 601.632 259.187 0.5 0.5 0 6 0.18
+EnemyHPComponent
+2400 350 40 5 -30 -50
+-----
+EntityID: 14
+TagComponent
+0
+PositionComponent
+519.881 258.993 0
+VelocityComponent
+27.4999 0.0851329
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+8 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.5 12 0 1 4294967295 1
+HealthComponent
+920 2400
+CircleComponent
+519.881 258.993 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal2Spritesheet/run.png" 519.881 258.993 0.5 0.5 0 6 0.18
+EnemyHPComponent
+2400 920 40 5 -30 -50
+-----
+EntityID: 15
+TagComponent
+0
+PositionComponent
+437.28 258.692 0
+VelocityComponent
+27.4735 0.0586707
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+8 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.5 12 0 1 4294967295 1
+HealthComponent
+600 2400
+CircleComponent
+437.28 258.692 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal2Spritesheet/run.png" 437.28 258.692 0.5 0.5 0 6 0.18
+EnemyHPComponent
+2400 600 40 5 -30 -50
+-----
+EntityID: 21
+TagComponent
+0
+PositionComponent
+895.088 558.77 0
+VelocityComponent
+-27.2604 -0.087341
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+4 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+1830 2400
+CircleComponent
+895.088 558.77 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 895.088 558.77 -0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 1830 40 5 -30 -50
+-----
+EntityID: 22
+TagComponent
+0
+PositionComponent
+915.051 621.449 0
+VelocityComponent
+-0.0228011 -27.5
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+3 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+915.051 621.449 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 915.051 621.449 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
+EntityID: 23
+TagComponent
+0
+PositionComponent
+915.251 704.415 0
+VelocityComponent
+-0.047822 -27.5
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+3 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+915.251 704.415 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 915.251 704.415 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
+EntityID: 24
+TagComponent
+0
+PositionComponent
+911.264 782.828 0
+VelocityComponent
+3.4996 -24.4913
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+3 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+911.264 782.828 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 911.264 782.828 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
+EntityID: 25
+TagComponent
+0
+PositionComponent
+835.467 789.679 0
+VelocityComponent
+27.4997 0.118583
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+2 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+835.467 789.679 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 835.467 789.679 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
+EntityID: 26
+TagComponent
+0
+PositionComponent
+752.632 789.344 0
+VelocityComponent
+27.4998 0.114575
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+2 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+752.632 789.344 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 752.632 789.344 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
+EntityID: 27
+TagComponent
+0
+PositionComponent
+670.219 790.523 0
+VelocityComponent
+24.7654 -8.59396
+PathComponent
+13
+600 840
+670 790
+910 790
+915 560
+705 560
+705 460
+400 460
+406 260
+845 260
+890 365
+1150 380
+1160 810
+1320 825
+2 27.5 0
+EnemyComponent
+0 0 2400 27.5 10 0.2 12 0 0 4294967295 1
+HealthComponent
+2400 2400
+CircleComponent
+670.219 790.523 18 0 0
+SpriteComponent
+"assets/FireMap/FireNormal1Spritesheet/run.png" 670.219 790.523 0.2 0.2 0 20 0.04
+EnemyHPComponent
+2400 2400 40 5 -30 -50
+-----
